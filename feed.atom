@@ -1,26 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-02T21:14:49.271Z</id>
+    <id>urn:2026-12-04T00:49:53.603Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-02T21:14:49.271Z</updated>
+    <updated>2026-12-04T00:49:53.603Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Turn Any Product into a Stunning Cinematic Commercial with AI | Migoo Product Effects Workflow]]></title>
+        <id>https://www.youtube.com/watch?v=FmYiDRRN2vg</id>
+        <link href="https://www.youtube.com/watch?v=FmYiDRRN2vg"/>
+        <updated>2026-12-03T13:54:08.000Z</updated>
+        <author>
+            <name>Learning Screen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[建築人像寫真，台南國家美術館（台南美術二館）#攝影教學 #引導 #攝影技巧 #人像寫真 #人像攝影]]></title>
+        <id>https://www.youtube.com/shorts/ZOPpnc2OXfg</id>
+        <link href="https://www.youtube.com/shorts/ZOPpnc2OXfg"/>
+        <updated>2026-12-03T12:30:22.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
+        <author>
+            <name>我都ok啊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Một Chút Nhạc EDM Thư Giãn "Nạp Năng Lượng Cho Ngày Mới" ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất 2026]]></title>
+        <id>https://www.youtube.com/watch?v=Ax2cviGrW58</id>
+        <link href="https://www.youtube.com/watch?v=Ax2cviGrW58"/>
+        <updated>2026-12-03T12:00:23.000Z</updated>
+        <author>
+            <name>FURY EDM</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Relaxing Hip-Hop Beat for Podcasts & Streams ☕ (Free to Use)  Purrple Cat - It Was Just A Dream]]></title>
+        <id>https://www.youtube.com/watch?v=1eX0qa2DFUQ</id>
+        <link href="https://www.youtube.com/watch?v=1eX0qa2DFUQ"/>
+        <updated>2026-12-03T11:00:35.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Mustafa Hacalaki / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/1BtmID9JMqI</id>
+        <link href="https://www.youtube.com/shorts/1BtmID9JMqI"/>
+        <updated>2026-12-03T05:00:36.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about MONOCHROME+ Ye FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-ye-filter/Learn more about FUJIFILM X Series &...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PRO Neg. Hi FS RECIPE x Artu Nepomuceno / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/IA-jIy3G8-s</id>
+        <link href="https://www.youtube.com/shorts/IA-jIy3G8-s"/>
+        <updated>2026-12-03T05:00:03.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about PRO Neg. Hi: https://www.fujifilm-x.com/global/products/film-simulation/pro-neg-hi/Learn more about FUJIFILM X Series & GFX : https://fujifi...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[1+1=3 in The Round. B2b @ Mainstage Electric Love]]></title>
         <id>https://www.youtube.com/shorts/AUeC2r0hnjw</id>
         <link href="https://www.youtube.com/shorts/AUeC2r0hnjw"/>
         <updated>2026-12-02T20:49:41.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「週三攝影週報」X-T6 發表！]]></title>
-        <id>https://www.youtube.com/watch?v=7aCEKuxfVbo</id>
-        <link href="https://www.youtube.com/watch?v=7aCEKuxfVbo"/>
-        <updated>2026-12-02T14:05:38.000Z</updated>
-        <author>
-            <name>我都ok啊</name>
         </author>
     </entry>
     <entry>
@@ -159,24 +208,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[X-T6 Promotional Video/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=rluwQYV89GI</id>
-        <link href="https://www.youtube.com/watch?v=rluwQYV89GI"/>
-        <updated>2026-12-02T09:30:34.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X Summit PARIS 2026 / FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=yPrfoEmiHd0</id>
-        <link href="https://www.youtube.com/watch?v=yPrfoEmiHd0"/>
-        <updated>2026-12-02T09:00:11.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[HahowＸ六角學院卡斯伯 最新課程「AI Agent 神隊友」公開說明會｜12/1 晚上八點直播]]></title>
         <id>https://www.youtube.com/watch?v=Rmx3LBsgbxI</id>
         <link href="https://www.youtube.com/watch?v=Rmx3LBsgbxI"/>
@@ -262,6 +293,7 @@
         <id>https://www.youtube.com/shorts/aIeCXwvVJxM</id>
         <link href="https://www.youtube.com/shorts/aIeCXwvVJxM"/>
         <updated>2026-11-30T10:00:35.000Z</updated>
+        <summary type="html"><![CDATA[道慈老師 2026年新的攝影線上課程上線囉🔥【在旅行中找到攝影｜風景、人像到街拍，透過你的視角來看世界】課程連結：https://seeds.com.tw/courses/taotzu結帳時輸入「tz300」即可獲得 NT$300 折扣優惠上片之後有不少觀眾跟我們分享購買後的使用心得許多人都是第一次購買 m43...]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -307,6 +339,7 @@
         <id>https://www.youtube.com/shorts/2dh3sxqGTA8</id>
         <link href="https://www.youtube.com/shorts/2dh3sxqGTA8"/>
         <updated>2026-11-29T00:45:00.000Z</updated>
+        <summary type="html"><![CDATA[AI 工具幾乎每個月都有新東西，今年的《AI 開發進化營》也跟著一路加課：・Skills 與 MCP：減少 AI 幻覺，讓 AI 連上外部服務・AI 測試：從自動測試到跨專案整合・SubAgent：讓 AI 分工處理任務・把 Claude Code 當龍蝦用：自動排程、遠端操控・從 0 到 1，用 AI 做一個網...]]></summary>
         <author>
             <name>六角學院</name>
         </author>
@@ -325,6 +358,7 @@
         <id>https://www.youtube.com/shorts/dpkp0xbv3dA</id>
         <link href="https://www.youtube.com/shorts/dpkp0xbv3dA"/>
         <updated>2026-11-28T00:30:03.000Z</updated>
+        <summary type="html"><![CDATA[Google 試算表、Notion、Figma，都能直接連給 ChatGPT、Claude 讀取，這種讓 AI 連上外部服務的連接方式叫 MCP通常會分成 2 種：・帳號層級：設定存在你的 OpenAI／Anthropic 帳號，接一次，網頁版、桌面版都能用・裝置層級：設定存在這台電腦，帳號層級做不到的再裝收藏起...]]></summary>
         <author>
             <name>六角學院</name>
         </author>
@@ -334,6 +368,7 @@
         <id>https://www.youtube.com/shorts/m2Nij68AkZo</id>
         <link href="https://www.youtube.com/shorts/m2Nij68AkZo"/>
         <updated>2026-11-27T13:30:14.000Z</updated>
+        <summary type="html"><![CDATA[用 AI 做好的網站，傳給朋友才發現只有自己打得開想讓大家登入、填資料，資料又不知道要存去哪…現在用 Cloudflare 可以從部署網站、串接資料庫還能加上 Google 帳號登入！程式交給 AI 寫，設定、串接和測試，卡斯伯陪你一步一步做加碼課《Cloudflare 手把手實作課》12/20（日）下午 3 小...]]></summary>
         <author>
             <name>六角學院</name>
         </author>
@@ -406,6 +441,7 @@
         <id>https://www.youtube.com/shorts/Xv1-pBEROxg</id>
         <link href="https://www.youtube.com/shorts/Xv1-pBEROxg"/>
         <updated>2026-11-25T10:00:16.000Z</updated>
+        <summary type="html"><![CDATA[道慈老師 2026年新的攝影線上課程上線囉🔥【在旅行中找到攝影｜風景、人像到街拍，透過你的視角來看世界】課程連結：https://seeds.com.tw/courses/taotzu結帳時輸入「tz300」即可獲得 NT$300 折扣優惠Brightin Star APO 35mm F1.7，終於來了！全片幅...]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -415,6 +451,7 @@
         <id>https://www.youtube.com/shorts/tHzLmxTeQ2A</id>
         <link href="https://www.youtube.com/shorts/tHzLmxTeQ2A"/>
         <updated>2026-11-24T19:19:49.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -523,6 +560,7 @@
         <id>https://www.youtube.com/shorts/II9vlm8Om5Q</id>
         <link href="https://www.youtube.com/shorts/II9vlm8Om5Q"/>
         <updated>2026-11-20T21:49:51.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -550,6 +588,7 @@
         <id>https://www.youtube.com/shorts/yaPQSlHToOc</id>
         <link href="https://www.youtube.com/shorts/yaPQSlHToOc"/>
         <updated>2026-11-19T12:30:39.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -577,6 +616,7 @@
         <id>https://www.youtube.com/shorts/3F4dEoqACJY</id>
         <link href="https://www.youtube.com/shorts/3F4dEoqACJY"/>
         <updated>2026-11-19T03:54:37.000Z</updated>
+        <summary type="html"><![CDATA[技能欄：熟悉 JavaScript作品欄：幾個上課的練習題看履歷的人，還是不知道這個人會做到哪面試官想知道的是：能不能自己做出一個網站、會不會串 API、遇到問題能不能自己解決練習題只能證明學過，但拿出一個完整的網站，商品資料從 API 取得、購物車能正常操作、畫面拆成元件，說服力差很多。到了面試，還能講出功能怎...]]></summary>
         <author>
             <name>六角學院</name>
         </author>
@@ -649,6 +689,7 @@
         <id>https://www.youtube.com/shorts/YPggQzCsatA</id>
         <link href="https://www.youtube.com/shorts/YPggQzCsatA"/>
         <updated>2026-11-16T12:00:17.000Z</updated>
+        <summary type="html"><![CDATA[數量明明改成 2 了，總金額還停在 1 件的價錢練習做購物車時，功能一多，一個一個手動改，小計改了，總金額忘了改，畫面跟結帳金額就對不上學過 JS、也會串 API 的話，這種改一處、漏一處的事，可以交給 Vue 來管：▪︎ 資料一變，畫面自動跟著更新▪︎ 商品卡片、購物車拆成元件，程式碼可以重複使用▪︎ 以後要加...]]></summary>
         <author>
             <name>六角學院</name>
         </author>
@@ -685,6 +726,7 @@
         <id>https://www.youtube.com/shorts/5e3pTk0EFgU</id>
         <link href="https://www.youtube.com/shorts/5e3pTk0EFgU"/>
         <updated>2026-11-16T03:51:00.000Z</updated>
+        <summary type="html"><![CDATA[這句話，我們只同意一半。卡斯伯老師自己用 AI 做了不少工具：排程發 Discord 公告、郵遞區號查詢、各種試算工具，還有一套英文學習工具。這些工具做得出來，靠的是過去學 coding 累積的底子：用 Vue 開發、前後端分離、資訊安全觀念。AI 會照指令做，沒講到的地方，它不一定會幫忙想到。像是趕著上線，直接...]]></summary>
         <author>
             <name>六角學院</name>
         </author>
@@ -696,15 +738,6 @@
         <updated>2026-11-15T12:00:29.000Z</updated>
         <author>
             <name>FURY EDM</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Peaceful Cinematic Music for Nature & Meditation 🌿 (Free to Use) | Ondrosik - Enchanted Valley]]></title>
-        <id>https://www.youtube.com/watch?v=LmZYicbpmLY</id>
-        <link href="https://www.youtube.com/watch?v=LmZYicbpmLY"/>
-        <updated>2026-11-15T11:00:03.000Z</updated>
-        <author>
-            <name>Audio Library</name>
         </author>
     </entry>
     <entry>
@@ -721,6 +754,7 @@
         <id>https://www.youtube.com/shorts/_QLWDAQYV5I</id>
         <link href="https://www.youtube.com/shorts/_QLWDAQYV5I"/>
         <updated>2026-11-13T15:48:59.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -730,6 +764,7 @@
         <id>https://www.youtube.com/shorts/k6Ez3ZgtCmw</id>
         <link href="https://www.youtube.com/shorts/k6Ez3ZgtCmw"/>
         <updated>2026-11-13T12:30:11.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -784,6 +819,7 @@
         <id>https://www.youtube.com/shorts/3DJ0nMwnuEg</id>
         <link href="https://www.youtube.com/shorts/3DJ0nMwnuEg"/>
         <updated>2026-11-11T15:43:00.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -811,6 +847,7 @@
         <id>https://www.youtube.com/shorts/g3MBOKMTioc</id>
         <link href="https://www.youtube.com/shorts/g3MBOKMTioc"/>
         <updated>2026-11-11T10:00:25.000Z</updated>
+        <summary type="html"><![CDATA[畢竟L10在現在直接的競爭對手不多在不考慮換鏡頭的前提下搭配標準焦段的隨身相機可能怎麼看都繞不開 L10承襲著過去經典的 Lx100 系列雖然體積放大了但加上了翻轉螢幕以及更完整的機身性能如果在這台跟 PEN 之間各位又會怎麼選擇呢？]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -820,6 +857,7 @@
         <id>https://www.youtube.com/shorts/3xqndt-VGdQ</id>
         <link href="https://www.youtube.com/shorts/3xqndt-VGdQ"/>
         <updated>2026-11-10T19:44:00.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -883,6 +921,7 @@
         <id>https://www.youtube.com/shorts/aE8-ejWi8TY</id>
         <link href="https://www.youtube.com/shorts/aE8-ejWi8TY"/>
         <updated>2026-11-08T04:22:48.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -928,6 +967,7 @@
         <id>https://www.youtube.com/shorts/7YlzkP_NphU</id>
         <link href="https://www.youtube.com/shorts/7YlzkP_NphU"/>
         <updated>2026-11-05T15:34:55.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -937,6 +977,7 @@
         <id>https://www.youtube.com/shorts/gXEOupM4DEY</id>
         <link href="https://www.youtube.com/shorts/gXEOupM4DEY"/>
         <updated>2026-11-05T12:30:30.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>我都ok啊</name>
         </author>
@@ -964,6 +1005,7 @@
         <id>https://www.youtube.com/shorts/bPybz0mHSAo</id>
         <link href="https://www.youtube.com/shorts/bPybz0mHSAo"/>
         <updated>2026-11-04T19:27:27.000Z</updated>
+        <summary type="html"><![CDATA[EP LOVE IS KIND FT. OAKS OUT NOW https://thechainsmokers.lnk.to/loveiskindBABY https://thechainsmokers.lnk.to/babyConnect with The Chainsmokers: https://disc...]]></summary>
         <author>
             <name>The Chainsmokers</name>
         </author>
@@ -973,6 +1015,7 @@
         <id>https://www.youtube.com/shorts/G2zzbTAORjw</id>
         <link href="https://www.youtube.com/shorts/G2zzbTAORjw"/>
         <updated>2026-11-04T15:05:46.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -982,6 +1025,7 @@
         <id>https://www.youtube.com/shorts/nR5kOmo8j74</id>
         <link href="https://www.youtube.com/shorts/nR5kOmo8j74"/>
         <updated>2026-11-04T14:59:55.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1000,6 +1044,7 @@
         <id>https://www.youtube.com/shorts/G3cATF_cpZk</id>
         <link href="https://www.youtube.com/shorts/G3cATF_cpZk"/>
         <updated>2026-11-04T14:49:44.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1009,6 +1054,7 @@
         <id>https://www.youtube.com/shorts/BQSVI65dk7M</id>
         <link href="https://www.youtube.com/shorts/BQSVI65dk7M"/>
         <updated>2026-11-04T14:27:01.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1018,6 +1064,7 @@
         <id>https://www.youtube.com/shorts/FzRR-UTprQo</id>
         <link href="https://www.youtube.com/shorts/FzRR-UTprQo"/>
         <updated>2026-11-04T14:22:44.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1027,6 +1074,7 @@
         <id>https://www.youtube.com/shorts/cqAnF_oM3Kk</id>
         <link href="https://www.youtube.com/shorts/cqAnF_oM3Kk"/>
         <updated>2026-11-04T14:16:07.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1036,6 +1084,7 @@
         <id>https://www.youtube.com/shorts/WMZHoUu_v3k</id>
         <link href="https://www.youtube.com/shorts/WMZHoUu_v3k"/>
         <updated>2026-11-04T14:11:13.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1045,6 +1094,7 @@
         <id>https://www.youtube.com/shorts/i3kGeMvALl4</id>
         <link href="https://www.youtube.com/shorts/i3kGeMvALl4"/>
         <updated>2026-11-04T14:04:52.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1054,6 +1104,7 @@
         <id>https://www.youtube.com/shorts/PBt1zjeTH4g</id>
         <link href="https://www.youtube.com/shorts/PBt1zjeTH4g"/>
         <updated>2026-11-04T14:00:17.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1063,6 +1114,7 @@
         <id>https://www.youtube.com/shorts/7juxFH8aRoA</id>
         <link href="https://www.youtube.com/shorts/7juxFH8aRoA"/>
         <updated>2026-11-04T13:52:49.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
         </author>
@@ -1072,44 +1124,9 @@
         <id>https://www.youtube.com/shorts/JpTteUjNTPU</id>
         <link href="https://www.youtube.com/shorts/JpTteUjNTPU"/>
         <updated>2026-11-04T13:47:59.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rokid Glasses 2 评测 ：AR1 后面的加号，加在哪里？]]></title>
-        <id>https://www.youtube.com/watch?v=zvNe4iB4ooY</id>
-        <link href="https://www.youtube.com/watch?v=zvNe4iB4ooY"/>
-        <updated>2026-11-04T05:50:51.000Z</updated>
-        <author>
-            <name>爱否科技</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We wanted to be something truly scary this halloween]]></title>
-        <id>https://www.youtube.com/shorts/EsgjT04AQp8</id>
-        <link href="https://www.youtube.com/shorts/EsgjT04AQp8"/>
-        <updated>2026-11-03T23:21:16.000Z</updated>
-        <author>
-            <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 Bản Nhạc EDM Thư Giãn Giảm Stress ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất 2026]]></title>
-        <id>https://www.youtube.com/watch?v=MXSGQcQxLvw</id>
-        <link href="https://www.youtube.com/watch?v=MXSGQcQxLvw"/>
-        <updated>2026-11-03T12:00:22.000Z</updated>
-        <author>
-            <name>FURY EDM</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FREEWELL × DUNNA DID IT 聯名磁吸濾鏡套組開箱]]></title>
-        <id>https://www.youtube.com/shorts/0q99rzXeaso</id>
-        <link href="https://www.youtube.com/shorts/0q99rzXeaso"/>
-        <updated>2026-11-03T09:58:36.000Z</updated>
-        <author>
-            <name>我都ok啊</name>
         </author>
     </entry>
 </feed>
