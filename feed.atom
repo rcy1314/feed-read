@@ -1,10 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-04T00:49:53.603Z</id>
+    <id>urn:2026-12-05T07:18:08.133Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-04T00:49:53.603Z</updated>
+    <updated>2026-12-05T07:18:08.133Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[2026年12月手遊推薦必玩精選！| Android/iOS雙平台第2期]]></title>
+        <id>https://www.youtube.com/watch?v=1q2XGVw8Bo0</id>
+        <link href="https://www.youtube.com/watch?v=1q2XGVw8Bo0"/>
+        <updated>2026-12-04T12:30:13.000Z</updated>
+        <author>
+            <name>花現新大鹿DoeDaDa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Heavy Dark Electronic Beat for Action Sports & Workout Videos 🔥 (Free to Use) | Aylex - Off Road]]></title>
+        <id>https://www.youtube.com/watch?v=RGrLawUD61U</id>
+        <link href="https://www.youtube.com/watch?v=RGrLawUD61U"/>
+        <updated>2026-12-04T11:00:13.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[为什么造一台“戴得住”的头显这么难? PICO Space Pro 评测]]></title>
+        <id>https://www.youtube.com/watch?v=CTu6dXcUNgk</id>
+        <link href="https://www.youtube.com/watch?v=CTu6dXcUNgk"/>
+        <updated>2026-12-04T09:42:46.000Z</updated>
+        <author>
+            <name>爱否科技</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Johnny Heathcote / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/FGmdTPtJSYk</id>
+        <link href="https://www.youtube.com/shorts/FGmdTPtJSYk"/>
+        <updated>2026-12-04T05:00:36.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about MONOCHROME : https://www.fujifilm-x.com/global/products/film-simulation/monochrome/Learn more about FUJIFILM X Series & GFX : https://fujifi...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[X-T6: Mark Fearnley x Street Snap/ FUJIFILM]]></title>
+        <id>https://www.youtube.com/watch?v=msDnDq-EF5E</id>
+        <link href="https://www.youtube.com/watch?v=msDnDq-EF5E"/>
+        <updated>2026-12-04T05:00:33.000Z</updated>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Pål Laukli / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/QQYGW7saaXU</id>
+        <link href="https://www.youtube.com/shorts/QQYGW7saaXU"/>
+        <updated>2026-12-04T05:00:08.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about MONOCHROME+ R FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-r-filter/Learn more about FUJIFILM X Series & G...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Turn Any Product into a Stunning Cinematic Commercial with AI | Migoo Product Effects Workflow]]></title>
         <id>https://www.youtube.com/watch?v=FmYiDRRN2vg</id>
@@ -176,33 +232,6 @@
         <id>https://www.youtube.com/watch?v=U5k5-rIG7oU</id>
         <link href="https://www.youtube.com/watch?v=U5k5-rIG7oU"/>
         <updated>2026-12-02T09:35:04.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X-T6: Hironori Watanabe x Wildlife/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=spXl2UCmXEg</id>
-        <link href="https://www.youtube.com/watch?v=spXl2UCmXEg"/>
-        <updated>2026-12-02T09:35:01.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Key Features of XF50-140mmF2.8 R LM OIS WR II / FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=b8GilKTrGA4</id>
-        <link href="https://www.youtube.com/watch?v=b8GilKTrGA4"/>
-        <updated>2026-12-02T09:32:19.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FUJINON XF50-140mmF2.8 R LM OIS WR II Promotional Video/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=urEyFr7PCQ4</id>
-        <link href="https://www.youtube.com/watch?v=urEyFr7PCQ4"/>
-        <updated>2026-12-02T09:31:28.000Z</updated>
         <author>
             <name>FUJIFILM X Series</name>
         </author>
@@ -704,15 +733,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cinematic Music for Sunrise Drone Shots 🌅 (No Copyright) | Scott Buckley - Hymn To The Dawn]]></title>
-        <id>https://www.youtube.com/watch?v=23W8BSHBpb4</id>
-        <link href="https://www.youtube.com/watch?v=23W8BSHBpb4"/>
-        <updated>2026-11-16T11:00:10.000Z</updated>
-        <author>
-            <name>Audio Library</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[交一辈子养老金，老了能回本吗？【大国之治·养老金】]]></title>
         <id>https://www.youtube.com/watch?v=P7XGd996bsg</id>
         <link href="https://www.youtube.com/watch?v=P7XGd996bsg"/>
@@ -951,182 +971,6 @@
         <updated>2026-11-06T12:00:25.000Z</updated>
         <author>
             <name>花現新大鹿DoeDaDa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Chainsmokers - ACL 2026 Vlog]]></title>
-        <id>https://www.youtube.com/watch?v=yn0-G6YLnbc</id>
-        <link href="https://www.youtube.com/watch?v=yn0-G6YLnbc"/>
-        <updated>2026-11-05T16:00:36.000Z</updated>
-        <author>
-            <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ok one last car test on Mulholland :)]]></title>
-        <id>https://www.youtube.com/shorts/7YlzkP_NphU</id>
-        <link href="https://www.youtube.com/shorts/7YlzkP_NphU"/>
-        <updated>2026-11-05T15:34:55.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[花與人像寫真，彰化，田中，九重葛花牆。#拍照景點 #攝影教學 #引導 #攝影技巧 #九重葛]]></title>
-        <id>https://www.youtube.com/shorts/gXEOupM4DEY</id>
-        <link href="https://www.youtube.com/shorts/gXEOupM4DEY"/>
-        <updated>2026-11-05T12:30:30.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>我都ok啊</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Top 15 Bản Nhạc EDM NCS Thư Giãn Nhẹ Nhàng ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất 2026]]></title>
-        <id>https://www.youtube.com/watch?v=N4Y3nTu7AmA</id>
-        <link href="https://www.youtube.com/watch?v=N4Y3nTu7AmA"/>
-        <updated>2026-11-05T12:00:34.000Z</updated>
-        <author>
-            <name>FURY EDM</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[不用搓招也能翻盤!《格鬥天王：拳面出擊》流派猜拳剋制比你想的還燒腦?! | Android/iOS 遊戲試玩介紹！]]></title>
-        <id>https://www.youtube.com/watch?v=SeYMbw4YWps</id>
-        <link href="https://www.youtube.com/watch?v=SeYMbw4YWps"/>
-        <updated>2026-11-05T10:00:04.000Z</updated>
-        <author>
-            <name>花現新大鹿DoeDaDa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Fall Tour is over… It’s time for something new.]]></title>
-        <id>https://www.youtube.com/shorts/bPybz0mHSAo</id>
-        <link href="https://www.youtube.com/shorts/bPybz0mHSAo"/>
-        <updated>2026-11-04T19:27:27.000Z</updated>
-        <summary type="html"><![CDATA[EP LOVE IS KIND FT. OAKS OUT NOW https://thechainsmokers.lnk.to/loveiskindBABY https://thechainsmokers.lnk.to/babyConnect with The Chainsmokers: https://disc...]]></summary>
-        <author>
-            <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[拒絕不需要理由 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/G2zzbTAORjw</id>
-        <link href="https://www.youtube.com/shorts/G2zzbTAORjw"/>
-        <updated>2026-11-04T15:05:46.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[如果完全不提到工作，你會怎麼介紹自己？ #shorts]]></title>
-        <id>https://www.youtube.com/shorts/nR5kOmo8j74</id>
-        <link href="https://www.youtube.com/shorts/nR5kOmo8j74"/>
-        <updated>2026-11-04T14:59:55.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【11/20 開課】AI 開發進化營說明會｜11/4 晚上八點 卡斯伯老師]]></title>
-        <id>https://www.youtube.com/watch?v=WgvUAfJtepM</id>
-        <link href="https://www.youtube.com/watch?v=WgvUAfJtepM"/>
-        <updated>2026-11-04T14:50:13.000Z</updated>
-        <author>
-            <name>六角學院</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[送里唯的情人節禮物 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/G3cATF_cpZk</id>
-        <link href="https://www.youtube.com/shorts/G3cATF_cpZk"/>
-        <updated>2026-11-04T14:49:44.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[人生第一次自己鍛刀 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/BQSVI65dk7M</id>
-        <link href="https://www.youtube.com/shorts/BQSVI65dk7M"/>
-        <updated>2026-11-04T14:27:01.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[如果只能買一支錶？ #shorts]]></title>
-        <id>https://www.youtube.com/shorts/FzRR-UTprQo</id>
-        <link href="https://www.youtube.com/shorts/FzRR-UTprQo"/>
-        <updated>2026-11-04T14:22:44.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[換了一台電車 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/cqAnF_oM3Kk</id>
-        <link href="https://www.youtube.com/shorts/cqAnF_oM3Kk"/>
-        <updated>2026-11-04T14:16:07.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tesla真的省到不行 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/WMZHoUu_v3k</id>
-        <link href="https://www.youtube.com/shorts/WMZHoUu_v3k"/>
-        <updated>2026-11-04T14:11:13.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[就你啊直男 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/i3kGeMvALl4</id>
-        <link href="https://www.youtube.com/shorts/i3kGeMvALl4"/>
-        <updated>2026-11-04T14:04:52.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[大家都說第一支好錶要買勞力士？我偏不要 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/PBt1zjeTH4g</id>
-        <link href="https://www.youtube.com/shorts/PBt1zjeTH4g"/>
-        <updated>2026-11-04T14:00:17.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[入門機械錶推薦 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/7juxFH8aRoA</id>
-        <link href="https://www.youtube.com/shorts/7juxFH8aRoA"/>
-        <updated>2026-11-04T13:52:49.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[羊蹄山真美 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/JpTteUjNTPU</id>
-        <link href="https://www.youtube.com/shorts/JpTteUjNTPU"/>
-        <updated>2026-11-04T13:47:59.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>JJJason自由攝影師</name>
         </author>
     </entry>
 </feed>
