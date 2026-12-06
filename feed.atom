@@ -1,10 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T07:18:08.133Z</id>
+    <id>urn:2026-12-06T07:04:37.123Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T07:18:08.133Z</updated>
+    <updated>2026-12-06T07:04:37.123Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Uplifting Electronic Music for Travel Vlogs & Drone Shots 🌍 (No Copyright) | Roa - Somewhere]]></title>
+        <id>https://www.youtube.com/shorts/KbkbbF5d7Zo</id>
+        <link href="https://www.youtube.com/shorts/KbkbbF5d7Zo"/>
+        <updated>2026-12-05T21:57:41.000Z</updated>
+        <summary type="html"><![CDATA[Fuel your travel vlogs and drone footage with this uplifting electronic track. This royalty free music delivers the driving momentum adventure creators need....]]></summary>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hãy Cùng Tôi Thư Giãn Với Những Bản Nhạc EDM Của "TheFatRat" ♫ Nhạc Điện Tử Gây Nghiện 2026]]></title>
+        <id>https://www.youtube.com/watch?v=sBjsyNOoUyk</id>
+        <link href="https://www.youtube.com/watch?v=sBjsyNOoUyk"/>
+        <updated>2026-12-05T12:00:09.000Z</updated>
+        <author>
+            <name>FURY EDM</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Uplifting Electronic Music for Travel Vlogs & Drone Shots 🌍 (No Copyright) | Roa - Somewhere]]></title>
+        <id>https://www.youtube.com/watch?v=2tqaR2P6sdo</id>
+        <link href="https://www.youtube.com/watch?v=2tqaR2P6sdo"/>
+        <updated>2026-12-05T11:00:36.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Built an Entire Marketing Campaign Using Claude + Dreamina AI!]]></title>
+        <id>https://www.youtube.com/watch?v=cua_vk4YYBI</id>
+        <link href="https://www.youtube.com/watch?v=cua_vk4YYBI"/>
+        <updated>2026-12-05T10:25:49.000Z</updated>
+        <author>
+            <name>Learning Screen</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026年12月手遊推薦必玩精選！| Android/iOS雙平台第2期]]></title>
         <id>https://www.youtube.com/watch?v=1q2XGVw8Bo0</id>
@@ -669,30 +706,12 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Playful Cinematic Music for Podcasts & Video Essays 🎬 (Free to Use) | Ondrosik - March 2]]></title>
-        <id>https://www.youtube.com/watch?v=qV1LmHPH81w</id>
-        <link href="https://www.youtube.com/watch?v=qV1LmHPH81w"/>
-        <updated>2026-11-18T11:00:04.000Z</updated>
-        <author>
-            <name>Audio Library</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Nhạc EDM Mix Hay Nhất Gây Nghiện Một Thời ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất 2026]]></title>
         <id>https://www.youtube.com/watch?v=sP0ji3rrMjI</id>
         <link href="https://www.youtube.com/watch?v=sP0ji3rrMjI"/>
         <updated>2026-11-17T12:00:14.000Z</updated>
         <author>
             <name>FURY EDM</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Relaxing Lo-fi Hip Hop for Streams & Cafes ☕  (Royalty Free) | Purrple Cat - A Short Walk With You]]></title>
-        <id>https://www.youtube.com/watch?v=r1PPckDMMSg</id>
-        <link href="https://www.youtube.com/watch?v=r1PPckDMMSg"/>
-        <updated>2026-11-17T11:00:00.000Z</updated>
-        <author>
-            <name>Audio Library</name>
         </author>
     </entry>
     <entry>
@@ -960,15 +979,6 @@
         <id>https://www.youtube.com/watch?v=VayDQS5iKCs</id>
         <link href="https://www.youtube.com/watch?v=VayDQS5iKCs"/>
         <updated>2026-11-07T10:00:22.000Z</updated>
-        <author>
-            <name>花現新大鹿DoeDaDa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年11月手遊推薦必玩精選！| Android/iOS雙平台手機遊戲第3期]]></title>
-        <id>https://www.youtube.com/watch?v=vDkVhMDZ9Ug</id>
-        <link href="https://www.youtube.com/watch?v=vDkVhMDZ9Ug"/>
-        <updated>2026-11-06T12:00:25.000Z</updated>
         <author>
             <name>花現新大鹿DoeDaDa</name>
         </author>
