@@ -1,10 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T07:04:37.123Z</id>
+    <id>urn:2026-12-07T07:41:59.886Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T07:04:37.123Z</updated>
+    <updated>2026-12-07T07:41:59.886Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Rinzi Ruiz / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/r8Gw-qcq-bU</id>
+        <link href="https://www.youtube.com/shorts/r8Gw-qcq-bU"/>
+        <updated>2026-12-07T05:00:39.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about MONOCHROME : https://www.fujifilm-x.com/global/products/film-simulation/monochrome/Learn more about FUJIFILM X Series & GFX : https://fujifi...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[X-T6: Cole Roberts x Wedding/ FUJIFILM]]></title>
+        <id>https://www.youtube.com/watch?v=yuADM-HC1cs</id>
+        <link href="https://www.youtube.com/watch?v=yuADM-HC1cs"/>
+        <updated>2026-12-07T05:00:35.000Z</updated>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Mary-Ann Weber / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/6wDod6PS9yA</id>
+        <link href="https://www.youtube.com/shorts/6wDod6PS9yA"/>
+        <updated>2026-12-07T05:00:26.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about MONOCHROME+ G FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-g-filter/Learn more about FUJIFILM X Series & G...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Sean Jindachot / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/DN8h3wjYJ70</id>
+        <link href="https://www.youtube.com/shorts/DN8h3wjYJ70"/>
+        <updated>2026-12-07T05:00:04.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about MONOCHROME+ G FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-g-filter/Learn more about FUJIFILM X Series & G...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cinematic Music for Documentaries 🎥 (Free to Use) | Scott Buckley - Path Through The Mountains]]></title>
+        <id>https://www.youtube.com/watch?v=uL9DR8Vag4w</id>
+        <link href="https://www.youtube.com/watch?v=uL9DR8Vag4w"/>
+        <updated>2026-12-06T11:00:14.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Uplifting Electronic Music for Travel Vlogs & Drone Shots 🌍 (No Copyright) | Roa - Somewhere]]></title>
         <id>https://www.youtube.com/shorts/KbkbbF5d7Zo</id>
@@ -233,42 +281,6 @@
         <id>https://www.youtube.com/watch?v=lbjSpBbnidw</id>
         <link href="https://www.youtube.com/watch?v=lbjSpBbnidw"/>
         <updated>2026-12-02T09:35:16.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X-T6: Lanna Apisukh x Travel Portrait/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=QY6Z7acCYj8</id>
-        <link href="https://www.youtube.com/watch?v=QY6Z7acCYj8"/>
-        <updated>2026-12-02T09:35:07.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X-T6: Derrick Ong x Portrait/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=7RKwnTrziYQ</id>
-        <link href="https://www.youtube.com/watch?v=7RKwnTrziYQ"/>
-        <updated>2026-12-02T09:35:05.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X-T6: Kim HyeonSeong x Street Photography/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=lMLMiSymwcM</id>
-        <link href="https://www.youtube.com/watch?v=lMLMiSymwcM"/>
-        <updated>2026-12-02T09:35:05.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X-T6: Tristan Shu x Action/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=U5k5-rIG7oU</id>
-        <link href="https://www.youtube.com/watch?v=U5k5-rIG7oU"/>
-        <updated>2026-12-02T09:35:04.000Z</updated>
         <author>
             <name>FUJIFILM X Series</name>
         </author>
@@ -669,15 +681,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Groovy Electronic Music for Fashion, Tech & Cooking Videos 👗 (Royalty Free) | tubebackr - Hold On]]></title>
-        <id>https://www.youtube.com/watch?v=ueYvYbpZZJ8</id>
-        <link href="https://www.youtube.com/watch?v=ueYvYbpZZJ8"/>
-        <updated>2026-11-19T11:00:19.000Z</updated>
-        <author>
-            <name>Audio Library</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[又是「熟悉 JavaScript」但面試官想知道的是.....]]></title>
         <id>https://www.youtube.com/shorts/3F4dEoqACJY</id>
         <link href="https://www.youtube.com/shorts/3F4dEoqACJY"/>
@@ -963,24 +966,6 @@
         <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>我都ok啊</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Top 15 EDM Mix Cực Phiêu "Phá Đảo Thế Giới Ảo" ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất 2026]]></title>
-        <id>https://www.youtube.com/watch?v=AvL6aacV8qY</id>
-        <link href="https://www.youtube.com/watch?v=AvL6aacV8qY"/>
-        <updated>2026-11-07T12:00:12.000Z</updated>
-        <author>
-            <name>FURY EDM</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[戰力到了卻翻車?《格鬥天王：拳面出擊》中後期是練度問題，還是流派沒換對?! | Android/iOS 遊戲試玩介紹！]]></title>
-        <id>https://www.youtube.com/watch?v=VayDQS5iKCs</id>
-        <link href="https://www.youtube.com/watch?v=VayDQS5iKCs"/>
-        <updated>2026-11-07T10:00:22.000Z</updated>
-        <author>
-            <name>花現新大鹿DoeDaDa</name>
         </author>
     </entry>
 </feed>
