@@ -1,12 +1,87 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-09T10:56:17.399Z</id>
+    <id>urn:2026-12-10T14:08:37.952Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T10:56:17.399Z</updated>
+    <updated>2026-12-10T14:08:37.952Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
-        <title type="html"><![CDATA[募資超前進度｜加碼直播：讓 AI 幫你上班一天，它到底能做到哪裡？｜六角學院卡斯伯 X Hahow 好學校]]></title>
+        <title type="html"><![CDATA[逆光人像怎麼拍？上山拍夕陽。 #拍照 #攝影教學 #引導 #攝影技巧 #人像寫真]]></title>
+        <id>https://www.youtube.com/shorts/UxQ2-78gcNQ</id>
+        <link href="https://www.youtube.com/shorts/UxQ2-78gcNQ"/>
+        <updated>2026-12-10T12:30:17.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
+        <author>
+            <name>我都ok啊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bright Electronic Music for Gaming & Tech Videos 🎮 (No Copyright) | Di Young - Pixel Bunny]]></title>
+        <id>https://www.youtube.com/watch?v=NtaNA_omq_M</id>
+        <link href="https://www.youtube.com/watch?v=NtaNA_omq_M"/>
+        <updated>2026-12-10T11:00:37.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SEPIA FS RECIPE x Madoka Fujimoto / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/YbzzsNNxR9U</id>
+        <link href="https://www.youtube.com/shorts/YbzzsNNxR9U"/>
+        <updated>2026-12-10T05:00:22.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ETERNA FS RECIPE x Laura Deus / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/76pl6GfN0Io</id>
+        <link href="https://www.youtube.com/shorts/76pl6GfN0Io"/>
+        <updated>2026-12-10T05:00:17.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about ETERNA: https://www.fujifilm-x.com/global/products/film-simulation/eterna/Learn more about FUJIFILM X Series & GFX : https://fujifilm-x.com#...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Turned a Story Idea into a Sci-Fi Short with Dreamina Drama Studio]]></title>
+        <id>https://www.youtube.com/watch?v=6KJIqc7PjYM</id>
+        <link href="https://www.youtube.com/watch?v=6KJIqc7PjYM"/>
+        <updated>2026-12-09T14:46:54.000Z</updated>
+        <author>
+            <name>Learning Screen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Một Chút Nhạc EDM Chill, Thư Giãn Gây Nghiện ♫ Nhạc Điện Tử Gây Nghiện Cho Ngày Dài Mệt Mỏi]]></title>
+        <id>https://www.youtube.com/watch?v=WLytI31HIFw</id>
+        <link href="https://www.youtube.com/watch?v=WLytI31HIFw"/>
+        <updated>2026-12-09T12:00:09.000Z</updated>
+        <author>
+            <name>FURY EDM</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027年全年度必玩手遊大作前瞻！| Android/iOS 雙平台年度期待新作盤點！]]></title>
+        <id>https://www.youtube.com/watch?v=eQupNYWgCuo</id>
+        <link href="https://www.youtube.com/watch?v=eQupNYWgCuo"/>
+        <updated>2026-12-09T12:00:02.000Z</updated>
+        <author>
+            <name>花現新大鹿DoeDaDa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Uplifting Electronic Music for Vlogs & Travel Videos 🚀 (No Copyright) | Scandinavianz - Ready]]></title>
+        <id>https://www.youtube.com/watch?v=7_oD7IBALhM</id>
+        <link href="https://www.youtube.com/watch?v=7_oD7IBALhM"/>
+        <updated>2026-12-09T11:00:01.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[募資達標 2800%｜加碼直播：讓 AI 幫你上班一天，它到底能做到哪裡？｜六角學院卡斯伯 X Hahow 好學校]]></title>
         <id>https://www.youtube.com/watch?v=_H0ll3stkTk</id>
         <link href="https://www.youtube.com/watch?v=_H0ll3stkTk"/>
         <updated>2026-12-09T10:01:53.000Z</updated>
@@ -305,16 +380,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Pål Laukli / FUJIFILM  #filmsimulation]]></title>
-        <id>https://www.youtube.com/shorts/QQYGW7saaXU</id>
-        <link href="https://www.youtube.com/shorts/QQYGW7saaXU"/>
-        <updated>2026-12-04T05:00:08.000Z</updated>
-        <summary type="html"><![CDATA[Learn more about MONOCHROME+ R FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-r-filter/Learn more about FUJIFILM X Series & G...]]></summary>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Turn Any Product into a Stunning Cinematic Commercial with AI | Migoo Product Effects Workflow]]></title>
         <id>https://www.youtube.com/watch?v=FmYiDRRN2vg</id>
         <link href="https://www.youtube.com/watch?v=FmYiDRRN2vg"/>
@@ -352,16 +417,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Mustafa Hacalaki / FUJIFILM  #filmsimulation]]></title>
-        <id>https://www.youtube.com/shorts/1BtmID9JMqI</id>
-        <link href="https://www.youtube.com/shorts/1BtmID9JMqI"/>
-        <updated>2026-12-03T05:00:36.000Z</updated>
-        <summary type="html"><![CDATA[Learn more about MONOCHROME+ Ye FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-ye-filter/Learn more about FUJIFILM X Series &...]]></summary>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[1+1=3 in The Round. B2b @ Mainstage Electric Love]]></title>
         <id>https://www.youtube.com/shorts/AUeC2r0hnjw</id>
         <link href="https://www.youtube.com/shorts/AUeC2r0hnjw"/>
@@ -381,7 +436,7 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[🎄30 Free Christmas Songs for Content Creators | No Copyright Holiday Music]]></title>
+        <title type="html"><![CDATA[No Copyright Christmas Music for Videos 🎄 1+ Hour of Free Background Music]]></title>
         <id>https://www.youtube.com/watch?v=UBL1Zdw2eoM</id>
         <link href="https://www.youtube.com/watch?v=UBL1Zdw2eoM"/>
         <updated>2026-12-02T11:00:16.000Z</updated>
@@ -675,24 +730,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hopeful Cinematic Score for Travel & Drone Films 🌄 (Free to Use) | Scott Buckley - A Kind Of Hope]]></title>
-        <id>https://www.youtube.com/watch?v=hS35rhRqfyE</id>
-        <link href="https://www.youtube.com/watch?v=hS35rhRqfyE"/>
-        <updated>2026-11-23T11:00:27.000Z</updated>
-        <author>
-            <name>Audio Library</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Playful Holiday Music for Gift Vlogs 🎁 (No Copyright) | Ondrosik - Where is my christmas present]]></title>
-        <id>https://www.youtube.com/watch?v=6QAlo_w-2YQ</id>
-        <link href="https://www.youtube.com/watch?v=6QAlo_w-2YQ"/>
-        <updated>2026-11-22T11:00:02.000Z</updated>
-        <author>
-            <name>Audio Library</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[我對海有一種說不出的著迷。]]></title>
         <id>https://www.youtube.com/watch?v=umNoZHm6ECk</id>
         <link href="https://www.youtube.com/watch?v=umNoZHm6ECk"/>
@@ -978,34 +1015,6 @@
         <summary type="html"><![CDATA[畢竟L10在現在直接的競爭對手不多在不考慮換鏡頭的前提下搭配標準焦段的隨身相機可能怎麼看都繞不開 L10承襲著過去經典的 Lx100 系列雖然體積放大了但加上了翻轉螢幕以及更完整的機身性能如果在這台跟 PEN 之間各位又會怎麼選擇呢？]]></summary>
         <author>
             <name>我都ok啊</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[getting nostalgic]]></title>
-        <id>https://www.youtube.com/shorts/3xqndt-VGdQ</id>
-        <link href="https://www.youtube.com/shorts/3xqndt-VGdQ"/>
-        <updated>2026-11-10T19:44:00.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Make a cinematic horror short film with CapCut PC as your AI video editor | Seed Audio 1.5]]></title>
-        <id>https://www.youtube.com/watch?v=yliPzORXAUM</id>
-        <link href="https://www.youtube.com/watch?v=yliPzORXAUM"/>
-        <updated>2026-11-10T16:52:31.000Z</updated>
-        <author>
-            <name>Learning Screen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[丹麥哥本哈根，被一條魚耽誤的寶藏城市｜陈曦Stanley]]></title>
-        <id>https://www.youtube.com/watch?v=rmDiNsU0yRM</id>
-        <link href="https://www.youtube.com/watch?v=rmDiNsU0yRM"/>
-        <updated>2026-11-10T12:00:18.000Z</updated>
-        <author>
-            <name>陈曦Stanley</name>
         </author>
     </entry>
 </feed>
