@@ -1,10 +1,85 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-10T14:08:37.952Z</id>
+    <id>urn:2026-12-11T14:44:47.819Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-10T14:08:37.952Z</updated>
+    <updated>2026-12-11T14:44:47.819Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[2026年12月手遊推薦必玩精選！| Android/iOS雙平台手機遊戲第3期]]></title>
+        <id>https://www.youtube.com/watch?v=YnSYMJMaZUI</id>
+        <link href="https://www.youtube.com/watch?v=YnSYMJMaZUI"/>
+        <updated>2026-12-11T12:00:19.000Z</updated>
+        <author>
+            <name>花現新大鹿DoeDaDa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nhạc EDM Chơi Game Cực Phiêu " Slowed" ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất]]></title>
+        <id>https://www.youtube.com/watch?v=4x8gQEpitpU</id>
+        <link href="https://www.youtube.com/watch?v=4x8gQEpitpU"/>
+        <updated>2026-12-11T12:00:02.000Z</updated>
+        <author>
+            <name>FURY EDM</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Peaceful Ambient Music for Morning Routine Vlogs 🌅 (Free to Use) | Ondrosik - Morning meditation]]></title>
+        <id>https://www.youtube.com/watch?v=Q62zFjqZXDc</id>
+        <link href="https://www.youtube.com/watch?v=Q62zFjqZXDc"/>
+        <updated>2026-12-11T11:00:37.000Z</updated>
+        <author>
+            <name>Audio Library</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SEPIA FS RECIPE x Nattaradee Meejamnong/ FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/x4ZmSlKF74I</id>
+        <link href="https://www.youtube.com/shorts/x4ZmSlKF74I"/>
+        <updated>2026-12-11T05:00:34.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about SEPIA: https://www.fujifilm-x.com/global/products/film-simulation/sepia/Learn more about FUJIFILM X Series & GFX : https://fujifilm-x.com#fu...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Chainsmokers - I Will Wait For You (Official Lyric Video)]]></title>
+        <id>https://www.youtube.com/watch?v=dmhnCvBV9yU</id>
+        <link href="https://www.youtube.com/watch?v=dmhnCvBV9yU"/>
+        <updated>2026-12-11T05:00:33.000Z</updated>
+        <author>
+            <name>The Chainsmokers</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[X-T6: Giulia Ficari x Travel Photography/ FUJIFILM]]></title>
+        <id>https://www.youtube.com/watch?v=VAzLIWbZwMA</id>
+        <link href="https://www.youtube.com/watch?v=VAzLIWbZwMA"/>
+        <updated>2026-12-11T05:00:27.000Z</updated>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SEPIA FS RECIPE x Mike Joubert / FUJIFILM  #filmsimulation]]></title>
+        <id>https://www.youtube.com/shorts/qYTsDUqA8Ds</id>
+        <link href="https://www.youtube.com/shorts/qYTsDUqA8Ds"/>
+        <updated>2026-12-11T05:00:09.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about SEPIA: https://www.fujifilm-x.com/global/products/film-simulation/sepia/Learn more about FUJIFILM X Series & GFX : https://fujifilm-x.com#fu...]]></summary>
+        <author>
+            <name>FUJIFILM X Series</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[dropping this one tn, 'i will wait for you']]></title>
+        <id>https://www.youtube.com/shorts/okZilKGqJLM</id>
+        <link href="https://www.youtube.com/shorts/okZilKGqJLM"/>
+        <updated>2026-12-10T21:20:58.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
+        <author>
+            <name>The Chainsmokers</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[逆光人像怎麼拍？上山拍夕陽。 #拍照 #攝影教學 #引導 #攝影技巧 #人像寫真]]></title>
         <id>https://www.youtube.com/shorts/UxQ2-78gcNQ</id>
@@ -278,16 +353,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Sean Jindachot / FUJIFILM  #filmsimulation]]></title>
-        <id>https://www.youtube.com/shorts/DN8h3wjYJ70</id>
-        <link href="https://www.youtube.com/shorts/DN8h3wjYJ70"/>
-        <updated>2026-12-07T05:00:04.000Z</updated>
-        <summary type="html"><![CDATA[Learn more about MONOCHROME+ G FILTER : https://www.fujifilm-x.com/global/products/film-simulation/monochrome-g-filter/Learn more about FUJIFILM X Series & G...]]></summary>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Cinematic Music for Documentaries 🎥 (Free to Use) | Scott Buckley - Path Through The Mountains]]></title>
         <id>https://www.youtube.com/watch?v=uL9DR8Vag4w</id>
         <link href="https://www.youtube.com/watch?v=uL9DR8Vag4w"/>
@@ -358,25 +423,6 @@
         <updated>2026-12-04T09:42:46.000Z</updated>
         <author>
             <name>爱否科技</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MONOCHROME FS RECIPE x Johnny Heathcote / FUJIFILM  #filmsimulation]]></title>
-        <id>https://www.youtube.com/shorts/FGmdTPtJSYk</id>
-        <link href="https://www.youtube.com/shorts/FGmdTPtJSYk"/>
-        <updated>2026-12-04T05:00:36.000Z</updated>
-        <summary type="html"><![CDATA[Learn more about MONOCHROME : https://www.fujifilm-x.com/global/products/film-simulation/monochrome/Learn more about FUJIFILM X Series & GFX : https://fujifi...]]></summary>
-        <author>
-            <name>FUJIFILM X Series</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X-T6: Mark Fearnley x Street Snap/ FUJIFILM]]></title>
-        <id>https://www.youtube.com/watch?v=msDnDq-EF5E</id>
-        <link href="https://www.youtube.com/watch?v=msDnDq-EF5E"/>
-        <updated>2026-12-04T05:00:33.000Z</updated>
-        <author>
-            <name>FUJIFILM X Series</name>
         </author>
     </entry>
     <entry>
@@ -662,15 +708,6 @@
         <updated>2026-11-25T12:00:33.000Z</updated>
         <author>
             <name>花現新大鹿DoeDaDa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mellow Hip-Hop for Travel Vlogs 🌅 (Royalty Free) | Purrple Cat - I Thought We'd Be Friends Forever]]></title>
-        <id>https://www.youtube.com/watch?v=QU8FUXKdgz8</id>
-        <link href="https://www.youtube.com/watch?v=QU8FUXKdgz8"/>
-        <updated>2026-11-25T11:00:19.000Z</updated>
-        <author>
-            <name>Audio Library</name>
         </author>
     </entry>
     <entry>
@@ -977,44 +1014,6 @@
         <updated>2026-11-12T12:49:02.000Z</updated>
         <author>
             <name>Learning Screen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[this song is called ‘take what you need’ and it’s coming out on Friday]]></title>
-        <id>https://www.youtube.com/shorts/3DJ0nMwnuEg</id>
-        <link href="https://www.youtube.com/shorts/3DJ0nMwnuEg"/>
-        <updated>2026-11-11T15:43:00.000Z</updated>
-        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
-        <author>
-            <name>The Chainsmokers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10款11月必玩手遊精選！| Android/iOS 雙平台手機遊戲推薦第4期]]></title>
-        <id>https://www.youtube.com/watch?v=T3n5wwnky6Q</id>
-        <link href="https://www.youtube.com/watch?v=T3n5wwnky6Q"/>
-        <updated>2026-11-11T12:00:33.000Z</updated>
-        <author>
-            <name>花現新大鹿DoeDaDa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Top 15 Nhạc EDM Mix Phiêu "Nhiều Cảm Xúc" ♫ Nhạc Điện Tử Gây Nghiện Hay Nhất 2026]]></title>
-        <id>https://www.youtube.com/watch?v=xMXjOiZzf4I</id>
-        <link href="https://www.youtube.com/watch?v=xMXjOiZzf4I"/>
-        <updated>2026-11-11T12:00:32.000Z</updated>
-        <author>
-            <name>FURY EDM</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[L10有機會成為今年最強隨身機嗎？]]></title>
-        <id>https://www.youtube.com/shorts/g3MBOKMTioc</id>
-        <link href="https://www.youtube.com/shorts/g3MBOKMTioc"/>
-        <updated>2026-11-11T10:00:25.000Z</updated>
-        <summary type="html"><![CDATA[畢竟L10在現在直接的競爭對手不多在不考慮換鏡頭的前提下搭配標準焦段的隨身相機可能怎麼看都繞不開 L10承襲著過去經典的 Lx100 系列雖然體積放大了但加上了翻轉螢幕以及更完整的機身性能如果在這台跟 PEN 之間各位又會怎麼選擇呢？]]></summary>
-        <author>
-            <name>我都ok啊</name>
         </author>
     </entry>
 </feed>
